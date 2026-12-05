@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="64" height="64" viewBox="0 0 64 64" role="img" aria-label="Beat Gap mark">
+  <rect width="64" height="64" fill="#1c201e"/>
+  <rect x="14" y="34" width="4" height="16" fill="#7eecc0"/>
+  <rect x="24" y="18" width="4" height="32" fill="#7eecc0"/>
+  <rect x="34" y="26" width="4" height="24" fill="#7eecc0"/>
+  <rect x="44" y="22" width="4" height="28" fill="#7eecc0"/>
+</svg>
